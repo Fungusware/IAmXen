@@ -7,9 +7,25 @@ A free web manager for XenServer and XCP-ng. Install it on one Linux or Windows 
 - Performance graphs, host logs, three user roles and an audit log
 - Pages update live from the server's event feed
 
-**Product page:** http://iamxen.fungusware.com
+**Product page:** https://iamxen.fungusware.com
 
 **It is a Beta.** It can change, restart, move and delete things on your servers. Try it first on servers you can afford to rebuild, and keep backups. [Release notes](RELEASE-NOTES.md) say what has and hasn't been tested.
+
+## Quick install
+
+One line downloads the latest Beta, checks it against the published checksum and installs it. Run it again to update.
+
+Linux:
+
+```sh
+curl -fsSL https://iamxen.fungusware.com/install.sh | sudo sh
+```
+
+Windows, in PowerShell as administrator:
+
+```powershell
+irm https://iamxen.fungusware.com/install.ps1 | iex
+```
 
 ## Download
 
@@ -21,7 +37,7 @@ Get the latest files from the [Releases page](https://github.com/Fungusware/IAmX
 | `iamxen-<version>-beta-win-x64.zip` | 64-bit Windows 10, Windows 11 or Windows Server |
 | `SHA256SUMS.txt` | Checksums of both files |
 
-## Install
+## Install from the download
 
 Linux:
 
