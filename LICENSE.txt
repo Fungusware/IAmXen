@@ -1,0 +1,24 @@
+IAmXen Beta licence
+
+Copyright (c) 2026 Fungusware. All rights reserved.
+
+1. You may install and use this Beta free of charge, for personal or business use, on computers you control.
+   Each install needs a serial number, free during the Beta. One serial number covers one install at a time and
+   lasts a year, and can be renewed free while the Beta is offered. Without one that is in date, IAmXen only
+   shows information. Do not get round or alter this check.
+   To make a serial number, Fungusware records the name, email address and any company you give. Activating sends
+   the serial number and a code identifying the computer to licensing.fungusware.com. IAmXen sends nothing
+   about your servers.
+2. You may copy the unchanged download to others, but you may not sell it or offer it as a paid service.
+3. You may not change, decompile or reverse engineer IAmXen, except where the law or the licence of a
+   third-party part gives you that right. Third-party parts keep their own licences, listed in
+   THIRD-PARTY-NOTICES.md, and nothing here limits the rights those give you.
+4. This is test software. It can change, move and delete things on your servers. It is provided "as is",
+   without warranty of any kind, including fitness for a particular purpose.
+5. To the extent the law allows, Fungusware is not liable for any loss or damage from using IAmXen, including
+   lost data, downtime or lost business. Keep your own backups.
+6. Fungusware may change or stop the Beta, and later versions may have different terms. Nothing here takes
+   away rights that consumer law gives you and that cannot be excluded.
+
+IAmXen is not made or endorsed by Cloud Software Group or the XCP-ng project. XenServer, XenCenter, Xen and
+XCP-ng are the names or trademarks of their owners.
