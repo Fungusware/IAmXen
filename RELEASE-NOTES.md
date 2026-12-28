@@ -2,6 +2,10 @@
 
 IAmXen is a free web manager for XenServer and XCP-ng, from Fungusware.
 
+## New in this version
+
+- The installers ask whether to open the firewall, so other computers can reach IAmXen (Windows, and ufw or firewalld on Linux).
+
 ## Serial number
 
 IAmXen needs a serial number. It is free during the Beta and lasts a year.
