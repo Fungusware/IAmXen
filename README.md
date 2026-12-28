@@ -13,7 +13,7 @@ A free web manager for XenServer and XCP-ng. Install it on one Linux or Windows 
 
 ## Quick install
 
-One line downloads the latest Beta, checks it against the published checksum and installs it. Run it again to update.
+One line downloads the latest Beta, checks it against the published checksum and installs it. Run it again to update. It asks whether to open the firewall so other computers can reach IAmXen; see the [install guide](INSTALL.md) for unattended installs.
 
 Linux:
 
