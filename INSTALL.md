@@ -29,8 +29,9 @@ irm https://iamxen.fungusware.com/install.ps1 | iex
 ```
 
 Each one downloads the latest Beta, checks it against the published checksum, and runs the installer below.
-Run it again to update. To reach it from other computers on Windows, use
-`& ([scriptblock]::Create((irm https://iamxen.fungusware.com/install.ps1))) -OpenFirewall`.
+Run it again to update. The installer asks whether to open the firewall so other computers can reach it. To say yes
+without being asked (for unattended installs), use `curl -fsSL https://iamxen.fungusware.com/install.sh | sudo sh -s -- --open-firewall`
+or `& ([scriptblock]::Create((irm https://iamxen.fungusware.com/install.ps1))) -OpenFirewall`.
 
 ## Linux, from the download
 
@@ -44,7 +45,7 @@ The installer prints the address and a **setup code**. Open the address, enter t
 
 - Settings: `/etc/iamxen.env`. Data: `/var/lib/iamxen`.
 - Log: `sudo journalctl -u iamxen`
-- If you use a firewall, allow TCP port 5443.
+- If ufw or firewalld is on, the installer asks to open TCP port 5443. With any other firewall, allow that port yourself.
 
 ## Windows, from the download
 
@@ -54,7 +55,7 @@ Unzip the download. In an **administrator** PowerShell window, in that folder:
 powershell -ExecutionPolicy Bypass -File .\install.ps1
 ```
 
-Add `-OpenFirewall` to reach it from other computers on private and domain networks. The installer prints the
+The installer asks whether to let other computers on private and domain networks reach it, and prints the
 address and a **setup code**.
 
 - Program: `C:\Program Files\IAmXen`. Data: `C:\ProgramData\IAmXen`. License: `C:\ProgramData\Fungusware\IAmXen`.
