@@ -5,6 +5,7 @@ A free web manager for XenServer and XCP-ng. Install it on one Linux or Windows 
 - Pools, hosts and VMs: power, console, live migration, snapshots and schedules, templates, maintenance mode
 - Disks, NICs, networks and storage, including ISO upload to SMB libraries
 - Performance graphs, host logs, three user roles and an audit log
+- Backup history and progress for each VM from Xackup Server (read-only)
 - Pages update live from the server's event feed
 
 **Product page:** https://iamxen.fungusware.com

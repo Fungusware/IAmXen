@@ -4,7 +4,7 @@ IAmXen is a free web manager for XenServer and XCP-ng, from Fungusware.
 
 ## New in this version
 
-- The installers ask whether to open the firewall, so other computers can reach IAmXen (Windows, and ufw or firewalld on Linux).
+- Backup status from Xackup Server: an administrator connects one from the account menu (Xackup Servers), with a token made in Xackup Server under Configuration > Xackup Center. Each VM then shows its backup history and progress. Read-only: jobs are still run and changed in Xackup Server.
 
 ## Serial number
 
@@ -76,10 +76,6 @@ Testing has been on a small lab. "Tested" means it worked there, not that it wor
 - No licence management, updates or patching of hosts.
 - Live progress and troubleshooting views are limited compared with XenCenter.
 - Sign-in attempts are limited by address. Behind a reverse proxy, everyone shares that proxy's address.
-
-## Coming later
-
-- Backup status from Xackup Server.
 
 ## Reporting a problem
 
